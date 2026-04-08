@@ -1,0 +1,399 @@
+body {
+    padding-top: 85px;
+}
+
+/* ===== SLIDER IMAGE ===== */
+.slider-img {
+    height: 420px;          /* perfect desktop size */
+    object-fit: cover;
+}
+
+/* ===== CAPTION PERFECT CENTER ===== */
+.carousel-caption {
+    background: rgba(0,0,0,0.6);
+    padding: 20px 25px;
+    border-radius: 12px;
+    max-width: 600px;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    bottom: auto;
+
+    text-align: center;
+}
+
+/* ===== TEXT ===== */
+.carousel-caption h2 {
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.carousel-caption p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* ===== BUTTON ===== */
+.carousel-caption .btn {
+    padding: 10px 25px;
+    font-size: 1rem;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+    .slider-img {
+        height: 260px;
+    }
+
+    .carousel-caption {
+        padding: 15px 18px;
+        max-width: 90%;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.4rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+
+    .carousel-caption .btn {
+        font-size: 0.85rem;
+        padding: 8px 18px;
+    }
+}
+
+
+
+/* Smooth animation */
+.product-card,
+.bid-card {
+    animation: fadeInUp 0.8s ease;
+}
+
+/* Sticky bid card */
+.bid-card {
+    top: 90px;
+}
+
+/* Gradient Button */
+.gradient-btn {
+    background: linear-gradient(45deg, #11998e, #38ef7d);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Timer Box */
+.timer-box {
+    background: #f8f9fa;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+/* Card Shadow */
+.card {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* Auction Card */
+.auction-card {
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.auction-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Image */
+.image-wrapper img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Timer Badge */
+.timer-badge {
+    background: #f1f5ff;
+    color: #0d6efd;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Gradient Button */
+.gradient-btn {
+    background: linear-gradient(45deg,#11998e,#38ef7d);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+
+/* Product Card */
+.product-card {
+    border-radius: 18px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Image Wrapper */
+.product-img-wrapper {
+    overflow: hidden;
+}
+
+.product-img-wrapper img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Gradient Button */
+.gradient-btn {
+    background: linear-gradient(45deg,#11998e,#38ef7d);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+
+/* Image card */
+.product-image-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Product info */
+.product-info {
+    background: #fff;
+    padding: 10px;
+}
+
+/* Auction box */
+.auction-box {
+    border-radius: 16px;
+    background: #f8fff9;
+    border: 1px solid #d9f5df;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* Gradient button */
+.gradient-btn {
+    background: linear-gradient(45deg,#11998e,#38ef7d);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Mobile spacing */
+@media(max-width:768px){
+    .product-info {
+        margin-top: 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
+
+
+
+.winner-row:hover{
+    background: #f8f9fa;
+    transform: scale(1.01);
+    transition: 0.2s ease;
+}
+
+/* Mobile responsive */
+@media(max-width:768px){
+    h2{
+        font-size: 1.5rem;
+    }
+
+    .table th,
+    .table td{
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+.slider-img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.carousel-caption {
+    bottom: 20%;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.carousel-caption h2 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.product-item {
+    transition: all 0.3s ease;
+}
+
+
+/* 🔥 Auction Card */
+.auction-card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auction-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* 🔥 Image Wrapper */
+.img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+/* Zoom Effect */
+.img-wrapper:hover img {
+    transform: scale(1.08);
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.img-wrapper:hover .overlay {
+    opacity: 1;
+}
+
+/* 🔥 Category Card */
+.category-card {
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* Hover Effect */
+.category-card:hover {
+    background: #595a5b;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    
+}
+
+/* Text Change */
+.category-card:hover .category-text {
+    color: #fff;
+}
+
+/* Default Text */
+.category-text {
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+
+ 

@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Http;
+
+use Illuminate\Foundation\Http\Kernel as HttpKernel;
+
+class Kernel extends HttpKernel
+{
+    protected $routeMiddleware = [
+            'guest' => \App\Http\Middleware\RedirectIfAuthenticated::class,
+
+    'auth' => \App\Http\Middleware\Authenticate::class,
+    ];
+}

@@ -1,0 +1,55 @@
+body {
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+            background: linear-gradient(180deg,#343a40,#212529);
+            color: white;
+            transition: 0.3s;
+            z-index: 1000;
+        }
+
+        .sidebar .nav-link {
+            color: #ccc;
+            margin: 5px 0;
+        }
+
+        .sidebar .nav-link:hover,
+        .sidebar .nav-link.active {
+            background: #495057;
+            color: #fff;
+            border-radius: 5px;
+        }
+
+        /* Main */
+        .main-content {
+            margin-left: 250px;
+            transition: 0.3s;
+        }
+
+        /* Header */
+        .admin-header {
+            background: #212529;
+            color: white;
+            padding: 15px;
+        }
+
+        /* Mobile */
+        @media (max-width: 992px) {
+            .sidebar {
+                left: -250px;
+            }
+
+            .sidebar.active {
+                left: 0;
+            }
+
+            .main-content {
+                margin-left: 0;
+            }
+        }
